@@ -1,6 +1,6 @@
 package maratonajavaintroducao;
 
-public class Aula05EstruturasCondicionais {
+public class Aula05EstruturasCondicionais1 {
     public static void main(String[] args) {
         int idade = 15;
         boolean isAutorizadoComprarBebidaAlcoolica = idade >= 18;
